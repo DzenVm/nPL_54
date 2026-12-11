@@ -37,7 +37,8 @@ export default function Page() {
             </p>
           </div>
           <figure className="figure">
-            <Image src="/img/group.webp" alt="Sala kameralna z tablicą wyników turnieju i automatami" width={1600} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <Image src="/img/group-viz.webp" alt="Sala kameralna z automatami pachinko" width={1600} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
           </figure>
         </div>
       </section>

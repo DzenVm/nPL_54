@@ -34,7 +34,8 @@ export default function Page() {
             </p>
           </div>
           <figure className="figure">
-            <Image src="/img/pins.webp" alt="Plansza pachinko z gwoździkami i kulkami w ruchu" width={1400} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <Image src="/img/pins-viz.webp" alt="Plansza pachinko z gwoździkami i kulkami w ruchu" width={1400} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
           </figure>
         </div>
       </section>
@@ -111,7 +112,8 @@ export default function Page() {
             </ol>
           </div>
           <figure className="figure">
-            <Image src="/img/balls.webp" alt="Kulki do pachinko gotowe do gry" width={1400} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <Image src="/img/balls-viz.webp" alt="Kulki do pachinko gotowe do gry" width={1400} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
           </figure>
         </div>
       </section>

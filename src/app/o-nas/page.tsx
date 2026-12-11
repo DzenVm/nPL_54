@@ -40,7 +40,8 @@ export default function Page() {
             </p>
           </div>
           <figure className="figure">
-            <Image src="/img/hall.webp" alt="Sala z automatami pachinko przygotowana do otwarcia" width={1600} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <Image src="/img/hall-viz.webp" alt="Sala z automatami pachinko przygotowana do otwarcia" width={1600} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
           </figure>
         </div>
       </section>

@@ -31,8 +31,9 @@ export default function Home() {
 
       <section className="hero">
         <div className="hero-bg">
-          <Image src="/img/hero.webp" alt="Rząd podświetlonych automatów pachinko w przyciemnionej sali" fill priority sizes="100vw" />
+          <Image src="/img/hero-viz.webp" alt="Rząd podświetlonych automatów pachinko w przyciemnionej sali" fill priority sizes="100vw" />
         </div>
+        <span className="image-disclosure hero-disclosure">Wizualizacja AI</span>
         <div className="container">
           <div className="hero-content">
             <span className="eyebrow">Pachinko w Warszawie · bez stawek · bez wygranych</span>
@@ -101,7 +102,8 @@ export default function Home() {
             </Link>
           </div>
           <figure className="figure">
-            <Image src="/img/pins.webp" alt="Zbliżenie planszy pachinko: mosiężne gwoździki i spadające stalowe kulki" width={1400} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <Image src="/img/pins-viz.webp" alt="Zbliżenie planszy pachinko: mosiężne gwoździki i spadające stalowe kulki" width={1400} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
           </figure>
         </div>
       </section>
@@ -176,7 +178,8 @@ export default function Home() {
             </ol>
           </div>
           <figure className="figure">
-            <Image src="/img/balls.webp" alt="Pełen koszyk błyszczących stalowych kulek do pachinko" width={1400} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <Image src="/img/balls-viz.webp" alt="Tacka błyszczących stalowych kulek do pachinko" width={1400} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+            <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
           </figure>
         </div>
       </section>
@@ -238,19 +241,24 @@ export default function Home() {
           </div>
           <div className="gallery">
             <figure className="figure">
-              <Image src="/img/hall.webp" alt="Sala główna z dwoma rzędami automatów pachinko i lampionami" width={1600} height={1000} sizes="(max-width: 760px) 100vw, 50vw" />
+              <Image src="/img/hall-viz.webp" alt="Sala główna z dwoma rzędami automatów pachinko i lampionami" width={1600} height={1000} sizes="(max-width: 760px) 100vw, 50vw" />
+              <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
             </figure>
             <figure className="figure">
-              <Image src="/img/lounge.webp" alt="Herbaciarnia z drewnianym barem, czajnikami i papierowymi lampionami" width={1600} height={1000} sizes="(max-width: 760px) 50vw, 25vw" />
+              <Image src="/img/lounge-viz.webp" alt="Herbaciarnia z drewnianym barem, czajnikami i papierowymi lampionami" width={1600} height={1000} sizes="(max-width: 760px) 50vw, 25vw" />
+              <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
             </figure>
             <figure className="figure">
-              <Image src="/img/group.webp" alt="Sala kameralna z tablicą wyników i trzema automatami" width={1600} height={1000} sizes="(max-width: 760px) 50vw, 25vw" />
+              <Image src="/img/group-viz.webp" alt="Sala kameralna z automatami pachinko" width={1600} height={1000} sizes="(max-width: 760px) 50vw, 25vw" />
+              <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
             </figure>
             <figure className="figure">
-              <Image src="/img/pins.webp" alt="Plansza automatu z gwoździkami i kieszeniami w kształcie tulipana" width={1400} height={1000} sizes="(max-width: 760px) 50vw, 25vw" />
+              <Image src="/img/pins-viz.webp" alt="Plansza automatu z gwoździkami i kieszeniami w kształcie tulipana" width={1400} height={1000} sizes="(max-width: 760px) 50vw, 25vw" />
+              <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
             </figure>
             <figure className="figure">
-              <Image src="/img/balls.webp" alt="Stalowe kulki do pachinko w koszyku" width={1400} height={1000} sizes="(max-width: 760px) 50vw, 25vw" />
+              <Image src="/img/balls-viz.webp" alt="Stalowe kulki do pachinko na drewnianej tacce" width={1400} height={1000} sizes="(max-width: 760px) 50vw, 25vw" />
+              <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
             </figure>
           </div>
           <div className="center" style={{ marginTop: 30 }}>

@@ -18,7 +18,7 @@ Opcjonalnie ustaw zmienną `NEXT_PUBLIC_GTAG_ID` (np. `AW-XXXXXXXXX`) w Vercel: 
 
 ## Grafiki
 
-Wszystkie ilustracje, favicon i obraz OG są generowane proceduralnie: `npm run images`.
+Zdjęcia wnętrz i detali są wizualizacjami AI zapisanymi w `public/img/*-viz.webp`. Pozostałe ilustracje, favicon i obraz OG można wygenerować proceduralnie: `npm run images`.
 
 ## Deploy
 

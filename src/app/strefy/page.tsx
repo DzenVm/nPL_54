@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 const zones = [
   {
-    img: "/img/hall.webp",
+    img: "/img/hall-viz.webp",
     alt: "Długa sala z rzędami automatów pachinko i lampionami pod sufitem",
     title: "Sala główna",
     lead: "Serce lokalu: dwa długie rzędy automatów, lampiony pod sufitem i nieustający szum kulek.",
@@ -22,7 +22,7 @@ const zones = [
     ],
   },
   {
-    img: "/img/pins.webp",
+    img: "/img/pins-viz.webp",
     alt: "Mechaniczna plansza pachinko w drewnianej obudowie",
     title: "Strefa retro",
     lead: "Automaty mechaniczne z lat 70. i 80., bez prądu, ekranów i efektów dźwiękowych.",
@@ -32,7 +32,7 @@ const zones = [
     ],
   },
   {
-    img: "/img/lounge.webp",
+    img: "/img/lounge-viz.webp",
     alt: "Herbaciarnia z drewnianym barem, czajnikami i papierowymi lampionami",
     title: "Herbaciarnia",
     lead: "Wyciszone pomieszczenie za ścianką z papieru shoji, z barem i niskimi stołkami.",
@@ -42,8 +42,8 @@ const zones = [
     ],
   },
   {
-    img: "/img/group.webp",
-    alt: "Sala kameralna z tablicą wyników i kilkoma automatami",
+    img: "/img/group-viz.webp",
+    alt: "Sala kameralna z automatami pachinko",
     title: "Sala kameralna",
     lead: "Wydzielone pomieszczenie z ośmioma automatami i ekranem z tablicą wyników.",
     text: [
@@ -75,6 +75,7 @@ export default function Page() {
             </div>
             <figure className="figure">
               <Image src={z.img} alt={z.alt} width={1600} height={1000} sizes="(max-width: 860px) 100vw, 50vw" />
+              <figcaption className="image-disclosure">Wizualizacja AI</figcaption>
             </figure>
           </div>
         </section>
